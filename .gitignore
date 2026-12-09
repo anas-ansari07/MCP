@@ -1,0 +1,3 @@
+# Local database and env files
+*.db
+.env
