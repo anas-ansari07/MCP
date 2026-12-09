@@ -1,6 +1,6 @@
 # DevNotes MCP
 
-![CI](https://github.com/anas-ansari07/mcp-notes/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/anas-ansari07/MCP/actions/workflows/ci.yml/badge.svg)
 
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants a
 persistent notes memory, backed by SQLite.
