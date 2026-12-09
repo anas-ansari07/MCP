@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Anas Ansari", email = "anasansari590@gmail.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 dependencies = [
     "mcp[cli]<2",
 ]
